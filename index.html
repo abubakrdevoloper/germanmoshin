@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEUTSCHE AUTO — Nemis Muhandisligi va Hashamatli Avtomobillar</title>
+  <meta name="description" content="Mercedes-Benz, BMW, Audi, Porsche, Volkswagen, Maybach va Opel — faqat Germaniya avtomobillariga bag'ishlangan premium katalog va texnik taqqoslash platformasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Ambient Glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-blue"></span>
+    <span class="ambient-orb orb-red"></span>
+    <span class="grid-overlay"></span>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="DEUTSCHE AUTO Bosh sahifa">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18" stroke="url(#navRing)" stroke-width="2.2" />
+            <path d="M10 26L20 10L30 26" stroke="#f4f6f9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M14.5 22H25.5" stroke="#00d2ff" stroke-width="2.2" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="navRing" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00d2ff" />
+                <stop offset="0.55" stop-color="#c5c6c7" />
+                <stop offset="1" stop-color="#ff3b30" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-title">DEUTSCHE <span>AUTO</span></span>
+          <span class="logo-sub">ENGINEERING ARCHIVE</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy navigatsiya">
+        <a href="#hero" class="nav-link active">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link">Katalog</a>
+        <a href="#brands" class="nav-link">Brendlar</a>
+        <a href="#stats-compare" class="nav-link">Taqqoslash</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="navSearchBtn" aria-label="Qidiruvga o'tish" title="Avtomobil qidirish">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn favorites-btn" id="favoritesToggleBtn" aria-label="Sevimlilar ro'yxati" title="Sevimlilar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+          </svg>
+          <span class="fav-badge" id="favCountBadge">0</span>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            MADE IN GERMANY &bull; PRECISION &amp; POWER
+          </div>
+          <h1 class="hero-title">
+            NEMIS MUHANDISLIGI.<br />
+            <span class="gradient-text">MUKAMMAL TEZLIK.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Shtutgart, Myunxen, Ingolshtadt va Volfsburgning eng afsonaviy 46 ta modeli bir joyda.
+            Haqiqiy texnik ko'rsatkichlar, jonli qidiruv, interaktiv taqqoslash va hashamatli qorong'u estetika.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-primary">
+              Katalogni ko'rish
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#stats-compare" class="btn btn-glass">
+              Modellarni taqqoslash
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value" id="heroTotalModels">46</span>
+              <span class="metric-label">Original Modellar</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">7</span>
+              <span class="metric-label">Afsonaviy Brend</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value" id="heroTopHp">887 HP</span>
+              <span class="metric-label">Maksimal Quvvat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card glass-panel">
+            <div class="showcase-top">
+              <span class="showcase-tag">FLAGSHIP SPOTLIGHT</span>
+              <span class="showcase-year">2024</span>
+            </div>
+            <div class="showcase-img-wrap">
+              <img
+                id="heroSpotlightImg"
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Porsche_911_GT3_RS_%282022%29_1X7A7164.jpg/960px-Porsche_911_GT3_RS_%282022%29_1X7A7164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+                alt="Porsche 911 GT3 RS"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="showcase-info">
+              <div>
+                <h2 id="heroSpotlightTitle">Porsche 911 GT3 RS</h2>
+                <p id="heroSpotlightEngine">4.0L Naturally Aspirated Flat-6</p>
+              </div>
+              <button type="button" class="btn-mini" id="heroSpotlightBtn">Batafsil</button>
+            </div>
+            <div class="showcase-telemetry">
+              <div class="tele-box">
+                <span>QUVVAT</span>
+                <strong id="heroSpotlightHp">525 HP</strong>
+              </div>
+              <div class="tele-box">
+                <span>0–100 KM/S</span>
+                <strong id="heroSpotlightAccel">3.2 s</strong>
+              </div>
+              <div class="tele-box">
+                <span>MAKS. TEZLIK</span>
+                <strong id="heroSpotlightSpeed">296 km/s</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="section brands-section" id="brands">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">AVTOSANOAT GIGANTLARI</span>
+            <h2 class="section-title">Germaniyaning 7 Yetakchi Brendi</h2>
+          </div>
+          <p class="section-desc">
+            Brendni tanlang — katalog darhol o'sha markaning barcha modellariga filtrlanadi.
+          </p>
+        </div>
+
+        <div class="brands-grid" id="brandsGrid">
+          <!-- Dynamically populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">PREMIUM KOLLEKSIYA</span>
+            <h2 class="section-title">Avtomobillar Katalogi</h2>
+          </div>
+          <div class="catalog-counter">
+            Topildi: <strong id="resultsCount">46</strong> ta model
+          </div>
+        </div>
+
+        <!-- Controls: Search, Brand Filters & Sort -->
+        <div class="catalog-controls glass-panel">
+          <div class="controls-top">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Model, brend yoki dvigatel bo'yicha qidirish (masalan: M5, GT3, RS6)..."
+                autocomplete="off"
+                aria-label="Avtomobillarni qidirish"
+              />
+              <button type="button" class="clear-search-btn hidden" id="clearSearchBtn" aria-label="Qidiruvni tozalash">&times;</button>
+            </div>
+
+            <div class="sort-box">
+              <label for="sortSelect" class="sort-label">Saralash:</label>
+              <select id="sortSelect" class="sort-select" aria-label="Avtomobillarni saralash">
+                <option value="default">Standart tartib</option>
+                <option value="price-asc">Narxi: Arzonidan qimmatiga</option>
+                <option value="price-desc">Narxi: Qimmatidan arzoniga</option>
+                <option value="hp-desc">Ot kuchi (HP): Yuqoridan pastga</option>
+                <option value="hp-asc">Ot kuchi (HP): Pastdan yuqoriga</option>
+                <option value="accel-asc">Tezlanish (0–100): Eng tezkor</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-bar" id="brandFilterBar" role="tablist" aria-label="Brendlar bo'yicha filtrlash">
+            <button type="button" class="filter-btn active" data-brand="Barchasi">Barchasi</button>
+            <button type="button" class="filter-btn" data-brand="Mercedes-Benz">Mercedes-Benz</button>
+            <button type="button" class="filter-btn" data-brand="BMW">BMW</button>
+            <button type="button" class="filter-btn" data-brand="Audi">Audi</button>
+            <button type="button" class="filter-btn" data-brand="Porsche">Porsche</button>
+            <button type="button" class="filter-btn" data-brand="Volkswagen">Volkswagen</button>
+            <button type="button" class="filter-btn" data-brand="Maybach">Maybach</button>
+            <button type="button" class="filter-btn" data-brand="Opel">Opel</button>
+          </div>
+        </div>
+
+        <!-- Cars Grid -->
+        <div class="cars-grid" id="carsGrid">
+          <!-- Rendered by script.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state glass-panel hidden" id="emptyState">
+          <div class="empty-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+          </div>
+          <h3>Mos avtomobil topilmadi</h3>
+          <p>Qidiruv so'zini o'zgartirib ko'ring yoki barcha brendlar filtrini tiklang.</p>
+          <button type="button" class="btn btn-primary" id="resetFiltersBtn">Filtrlarni tozalash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics & Comparison Section -->
+    <section class="section stats-compare-section" id="stats-compare">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">TELEMETRIYA VA ANALITIKA</span>
+            <h2 class="section-title">Taqqoslash va Statistika</h2>
+          </div>
+          <p class="section-desc">
+            Istalgan ikki nemis avtomobilini yonma-yon qo'yib, ularning quvvati, tezlanishi va narxini solishtiring.
+          </p>
+        </div>
+
+        <!-- Live Telemetry Summary -->
+        <div class="stats-overview" id="statsOverview">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <!-- Interactive 2-Car Head-to-Head Comparator -->
+        <div class="compare-panel glass-panel">
+          <div class="compare-selectors">
+            <div class="compare-select-group">
+              <label for="compareSelectA">1-Avtomobil</label>
+              <select id="compareSelectA" class="compare-select"></select>
+            </div>
+            <div class="vs-badge" aria-hidden="true">VS</div>
+            <div class="compare-select-group">
+              <label for="compareSelectB">2-Avtomobil</label>
+              <select id="compareSelectB" class="compare-select"></select>
+            </div>
+          </div>
+
+          <div class="compare-arena" id="compareArena">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Showroom Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">INDIVIDUAL KONSULTATSIYA</span>
+          <h2 class="section-title">Rasmiy Shourum va Aloqa</h2>
+          <p class="section-desc">
+            Maxsus komplektatsiya, texnik maslahat yoki test-drayv bo'yicha so'rov qoldiring. Mutaxassislarimiz siz bilan bog'lanadi.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card glass-panel">
+              <span class="contact-label">MANZIL</span>
+              <strong>Toshkent sh., Amir Temur shoh ko'chasi, 108</strong>
+            </div>
+            <div class="contact-card glass-panel">
+              <span class="contact-label">ISH VAQTI</span>
+              <strong>Dushanba – Shanba: 09:00 – 21:00</strong>
+            </div>
+            <div class="contact-card glass-panel">
+              <span class="contact-label">ALOQA MARKAZI</span>
+              <strong>+998 (71) 200-45-00 &bull; info@deutscheauto.uz</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass-panel" id="contactForm" novalidate>
+          <h3>So'rov yuborish</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Ismingiz</label>
+              <input type="text" id="contactName" required placeholder="Ismingizni kiriting" />
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Telefon raqam</label>
+              <input type="tel" id="contactPhone" required placeholder="+998 90 123 45 67" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contactCar">Qiziqtirgan model</label>
+            <select id="contactCar" class="compare-select">
+              <option value="Umumiy maslahat">Umumiy maslahat</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactMsg">Xabaringiz</label>
+            <textarea id="contactMsg" rows="3" placeholder="Komplektatsiya yoki savolingizni yozing..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">So'rovni yuborish</button>
+          <p class="form-status hidden" id="contactStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-title">DEUTSCHE <span>AUTO</span></span>
+        <p>Nemis avtomobilsozligi san'ati — aniqlik, kuch va hashamat uyg'unligi.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Bosh sahifa</a>
+        <a href="#catalog">Katalog</a>
+        <a href="#brands">Brendlar</a>
+        <a href="#stats-compare">Taqqoslash</a>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="footerYear">2026</span> DEUTSCHE AUTO. Barcha huquqlar himoyalangan.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Car Details Modal -->
+  <div class="modal-backdrop hidden" id="carModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content glass-panel">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Oynani yopish">&times;</button>
+      <div class="modal-grid" id="modalBody">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Favorites Slide-Over Drawer -->
+  <div class="drawer-backdrop hidden" id="favoritesDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-panel glass-panel">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">SAQLANGAN MODELLAR</span>
+          <h3 id="drawerTitle">Sevimlilar ro'yxati</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeDrawerBtn" aria-label="Sevimlilarni yopish">&times;</button>
+      </div>
+
+      <div class="drawer-body" id="favoritesList">
+        <!-- Populated dynamically by script.js -->
+      </div>
+
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-glass btn-full" id="clearFavoritesBtn">Barchasini tozalash</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
